@@ -22,12 +22,11 @@ Spring security can support the following:
 14. Custom authentication providers
 15. Custom filters and filter chain
 
-# First project
 
 ## What is Sping Initializr
 Spring Initializr is a tool that generates the starting structure of a Spring Boot project for you. Think of it as a project setup assistant
 
-![spring-initializr](./images/image.png)
+![spring-initializr](./images/spring-initializr.png)
 
 go to https://start.spring.io/?utm_source=chatgpt.com and add these dependencies: spring security dependency, spring starter,spring web dependency, lombok, Spring data JPA
 
@@ -79,3 +78,12 @@ we can set our own username and password for testing purpose in `application.pro
 
 - spring.security.user.name=jonathan
 - spring.security.user.password=12345678
+
+## What happens when you submit a login form?
+
+Imagine you enter:
+- Username: jonathan
+- Password: 12345678
+
+Then flow goes like this: 
+![login-flow-state](./images/login-flow-img.png)
