@@ -86,4 +86,4 @@ Imagine you enter:
 - Password: 12345678
 
 Then flow goes like this: 
-![login-flow-state](./images/login-flow-img.png)
+<img src="./images/login-flow-img.png" alt="Description" width="300" height="500">
