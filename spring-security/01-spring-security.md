@@ -22,6 +22,35 @@ Spring security can support the following:
 14. Custom authentication providers
 15. Custom filters and filter chain
 
+## 5 Major Concepts of spring security.
+
+- Authentication
+- Authorization
+- Principal
+- Granted Authority
+- Roles
+
+### Authentication means:  Verifying who the user is.
+It checks whether the person trying to access the system is really a valid user.
+
+Common types of Authentication:
+- Password Authentication
+- OTP Authentication
+- Biometric Authentication
+- Token Authentication
+
+### Authorization means: What can you access
+It checks, what resources authenticated user allowed to access.
+
+
+### Authentication vs Authorization
+
+| Feature | Authentication | Authorization |
+| --- | --- | --- |
+| Meaning | Verify identity | Verify permissions |
+| Question | Who are you? | What can you do? |
+| Example | Login with password | Access admin page |
+
 
 ## What is Sping Initializr
 Spring Initializr is a tool that generates the starting structure of a Spring Boot project for you. Think of it as a project setup assistant
