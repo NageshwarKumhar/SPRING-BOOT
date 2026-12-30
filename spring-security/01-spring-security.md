@@ -86,4 +86,5 @@ Imagine you enter:
 - Password: 12345678
 
 Then flow goes like this: 
+
 <img src="./images/login-flow-img.png" alt="Description" width="300" height="500">
