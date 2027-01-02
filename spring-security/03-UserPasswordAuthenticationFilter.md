@@ -45,11 +45,11 @@ AuthenticationException - if authentication fails.
 
 ## How It Fits in the Auth Flow
 
-1. Match request: Extends AbstractAuthenticationProcessingFilter and triggers by default on POST /login (only active when form login or the filter is wired into the chain).
-2. Extract credentials: attemptAuthentication reads username (trimmed) and password via obtainUsername and obtainPassword.
-3. Build token: Creates an unauthenticated UsernamePasswordAuthenticationToken and attaches request details via setDetails.
-4. Authenticate: Passes the token to AuthenticationManager (typically ProviderManager -> DaoAuthenticationProvider using UserDetailsService and PasswordEncoder).
-5. Finish up: On success, AbstractAuthenticationProcessingFilter stores the result in the security context and invokes AuthenticationSuccessHandler; on failure, it invokes AuthenticationFailureHandler
+1. **Match request**: Extends AbstractAuthenticationProcessingFilter and triggers by default on POST /login (only active when form login or the filter is wired into the chain).
+2. **Extract credentials**: attemptAuthentication reads username (trimmed) and password via obtainUsername and obtainPassword.
+3. **Build token**: Creates an unauthenticated UsernamePasswordAuthenticationToken and attaches request details via setDetails.
+4. **Authenticate**: Passes the token to AuthenticationManager (typically ProviderManager -> DaoAuthenticationProvider using UserDetailsService and PasswordEncoder).
+5. **Finish up**: On success, AbstractAuthenticationProcessingFilter stores the result in the security context and invokes AuthenticationSuccessHandler; on failure, it invokes AuthenticationFailureHandler
 
 ## Defaults & Customization Hooks
 
