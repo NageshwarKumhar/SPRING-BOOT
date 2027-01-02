@@ -106,7 +106,9 @@ Imagine you have different rules:
 **Spring may create multiple SecurityFilterChains:**
 
 SecurityFilterChain #1
+
 SecurityFilterChain #2
+
 SecurityFilterChain #3
 
 Now Spring needs something that decides :-
@@ -183,3 +185,5 @@ AuthorizationFilter
    v
 Controller
 </pre>
+
+![spring-security-full-image](./images/spring-security-architecture-full.png)
